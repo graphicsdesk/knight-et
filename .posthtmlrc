@@ -7,12 +7,251 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "As a college student, Jameel Jaffer did not have his sights set on landing a job in law—much less a job at Columbia."
+          },
+          {
+            "type": "text",
+            "value": "A former investment banker, Jaffeer pivoted to law seeking to explore “the biggest questions.” After attending Harvard Law School, Jaffer dove into the legal arena through work for a federal appeals court judge, the chief justice of Canada’s supreme court, private practice, and eventually the American Civil Liberties Union, which he started volunteering for after the attacks of 9/11."
+          },
+          {
+            "type": "text",
+            "value": "In spring 2016, after 14 years at the ACLU, where he was deputy legal director, Columbia came knocking on his door with a proposal: to lead the Knight First Amendment Institute. The plan was for a Columbia-affiliated organization that would tackle First Amendment-related issues through litigation and education, with a focus on how the digital landscape affects the freedoms of speech and press."
+          },
+          {
+            "type": "text",
+            "value": "When former University President Lee Bollinger, Law ’71, a First Amendment scholar, announced the creation of the institute in May 2016, he described it as an initiative that would advance the “public service component” of Columbia’s mission. The Knight Foundation—an organization that funds newsrooms, arts and culture, and community development initiatives across the country—and Columbia collectively contributed $60 million to create the institute."
+          },
+          {
+            "type": "text",
+            "value": "“It was the right time for me and sounded like a really exciting possibility at a moment when everybody understood that free speech and new technology was going to present a whole host of challenging new questions,” Jaffer said. “I jumped at the chance.”"
+          },
+          {
+            "type": "text",
+            "value": "In celebration of the institute’s 10th anniversary, Journalism School Dean Jelani Cobb and Journalism School dean emeritus Nicholas Lemann, who both serve as board members of the institute, spoke to Spectator about the institute’s work, its changing relationship with Columbia amid a period of national scrutiny, and its focus on charting the future of the First Amendment in the United States."
+          },
+          {
+            "type": "text",
+            "value": "<b>A broader defense of the First Amendment </b>"
+          },
+          {
+            "type": "text",
+            "value": "Lemann, who was involved with the institute’s founding from the start and was part of the group that chose Jaffer to lead the institute, told Spectator that its origins came about in conversations he had with then-president of the Knight Foundation Alberto Ibargüen during Lemann’s tenure as dean."
+          },
+          {
+            "type": "text",
+            "value": "The conversations, which Lemann characterized as “preliminary talks,” focused on creating an organization that supported the legal departments of media companies at a time when those departments were being hampered by the shifting economic landscape of journalism."
+          },
+          {
+            "type": "text",
+            "value": "Bollinger approached Lemann a year after he left his position as dean in 2013 to tell him that plans for a similar organization were back on track. He called on Lemann to get involved with building the institute."
+          },
+          {
+            "type": "text",
+            "value": "Jaffer said Bollinger was “absolutely essential” in the institute’s creation, adding that Bollinger’s conversations with Ibargüen led them to realize that “the free speech precedent that we had inherited might not be adequate to the challenges that new technology was presenting.”"
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/K4BXTVNMHJDSJOHF2EW347LU4I.JPG",
+              "caption": "Lemann and Jaffer pointed to Bollinger’s First Amendment expertise as playing a critical role in crafting the institute.",
+              "credit": "Sydney Lee"
+            }
+          },
+          {
+            "type": "text",
+            "value": "According to Jaffer, Bollinger and Ibargüen concluded that “the country needs an organization that is focused on the future of the First Amendment.”"
+          },
+          {
+            "type": "text",
+            "value": "Cobb, who assumed his role on the board in October 2022, described his role as a “sounding board” and “connector” for the institute, providing insight into the world of journalism."
+          },
+          {
+            "type": "text",
+            "value": "He noted that the institute has been  “carving out a particular space” at the intersection of the digital landscape and “thorny” First Amendment questions."
+          },
+          {
+            "type": "text",
+            "value": "When comparing the initial vision for the institute to its present day structure, Lemann noted that Bollinger “slightly reshaped the idea” that Ibargüen had of providing legal aid to news organizations to instead focus on “business strategic litigation,” which includes a “publishing and intellectual component.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>Litigating against Trump</b>"
+          },
+          {
+            "type": "text",
+            "value": "Soon after its founding, the institute would find itself litigating against the highest-ranking official in the country: the president."
+          },
+          {
+            "type": "text",
+            "value": "In March 2017, the institute <a href=\"https://web.archive.org/web/20190114160146/https://www.columbiaspectator.com/news/2017/03/28/columbias-knight-first-amendment-institute-sues-federal-government-for-records-of-phone-and-laptop-searches-conducted-at-border/\">sued</a> President Donald Trump’s administration to obtain information about Customs and Border Protection officers’ searches of travelers’ electronic devices. The case is still ongoing."
+          },
+          {
+            "type": "text",
+            "value": "Jaffer had already sued Trump’s predecessors prior to joining the institute, such as George W. Bush for sending prisoners to the Guantanamo Bay detention center and Barack Obama, CC ’83, for utilizing drones to carry out “targeted killings” of individuals with alleged ties to terror groups in the Middle East and Africa. However, he told Spectator that the lawsuit against the Trump administration served as a critical moment in defining the future of the institute."
+          },
+          {
+            "type": "text",
+            "value": "“There were a lot of very big questions about what the Knight Institute should be,” Jaffer said. “‘Should the Knight Institute be an organization that litigates? Should it be an organization that does research or sponsors research? What kind of research? Should we be engaged in policy debates? In what way should we be engaged in policy debates?’”"
+          },
+          {
+            "type": "text",
+            "value": "That initial case against the Trump administration would not be the institute’s last."
+          },
+          {
+            "type": "text",
+            "value": "It would soon get involved in a slew of other cases against Trump’s first administration, including an April 2017 <a href=\"https://knightcolumbia.org/content/knight-institute-sues-white-house-visitor-logs\">case</a> against the Department of Homeland Security for its visits to the White House, Trump Tower, and Mar-a-Lago. It also challenged the federal government’s immigration policies in <a href=\"https://www.columbiaspectator.com/news/2017/10/26/knight-institute-sues-trump-administration-over-social-media-monitoring/\">October 2017</a> and <a href=\"https://www.columbiaspectator.com/news/2019/12/06/columbias-knight-institute-challenges-federal-social-media-screening-regulations-for-visa-applicants/\">December 2019</a>."
+          },
+          {
+            "type": "text",
+            "value": "But a July 2017 case would prove consequential in challenging decades-long First Amendment precedent. In the case, the institute argued that Trump blocking seven individuals who criticized his policy decisions on his Twitter account—which he used in a presidential capacity— violated the individuals’ freedom of speech."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/4CVNP7HW7VGMLGN7LSPCQYE2GM.JPG",
+              "caption": "The institute has litigated cases against Trump for most of its decade-long existence.",
+              "credit": "Joseph Zuloaga"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Jaffer says that case, which the institute <a href=\"https://www.columbiaspectator.com/news/2018/05/24/columbias-knight-institute-wins-first-amendment-lawsuit-against-trump/\">won</a> in May 2018 and which was <a href=\"https://www.columbiaspectator.com/news/2019/07/09/second-circuit-rules-in-favor-of-columbia-knight-institute-in-trump-twitter-suit/\">upheld</a> in July 2019 by the 2nd U.S. Circuit Court of Appeals, served as a precedent-setting decision for regulations on social media within First Amendment jurisprudence. More broadly, it redefined how freedom of speech applies in the digital arena."
+          },
+          {
+            "type": "text",
+            "value": "“When we sued, nobody was thinking of government official social media accounts as public forums within the meaning of the First Amendment,” Jaffer said. “That is a proposition that we at the Knight Institute introduced.”"
+          },
+          {
+            "type": "text",
+            "value": "The Supreme Court rendered the case moot—losing practical significance—in April 2021, siding with an 11th-hour brief <a href=\"https://knightcolumbia.org/documents/626d362988\">filed</a> by the outgoing acting U.S. solicitor general on Jan. 19, 2021—one day before Trump’s first term was set to end. The brief argued that the case was mute because incoming President Joe Biden would not have control over Trump’s personal Twitter account."
+          },
+          {
+            "type": "text",
+            "value": "The institute accepted the declaration, but it viewed Twitter’s decision to suspend Trump after the Jan. 6, 2021, attack on the U.S. Capitol as the proper rationale for the court’s ruling."
+          },
+          {
+            "type": "text",
+            "value": "The 2024 Supreme Court case<i> </i>Lindke v. Freed<i> </i>would build upon arguments presented in the institute’s case but added a caveat, which noted that public officials blocking users on their social media accounts violated the First Amendment only if officials possessed and exercised their authority to speak on behalf of a state."
+          },
+          {
+            "type": "text",
+            "value": "Cobb pointed out that throughout the institute’s existence, it has been able to cut through the political noise while addressing different First Amendment-related dilemmas."
+          },
+          {
+            "type": "text",
+            "value": "“If you are in the midst of a Democratic administration, there’ll be particular challenges to the First Amendment that can arise,” he said. “If you’re in the midst of a Republican administration, there are particular challenges that can arise. And it’s really about trying to maintain a kind of GPS for due north, irrespective of what the political climate is.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>The relationship with Columbia</b>"
+          },
+          {
+            "type": "text",
+            "value": "Aside from federal lawsuits, the institute has recently found itself to be critical of developments  at the University that houses it."
+          },
+          {
+            "type": "text",
+            "value": "Since the <a href=\"https://www.columbiaspectator.com/news/2023/10/12/hundreds-of-protesters-pack-campus-following-escalation-of-violence-in-israel-and-gaza/\">start</a> of campus protests over the war in Gaza in October 2023, the institute has issued statements <a href=\"https://www.columbiaspectator.com/news/2023/11/19/knight-first-amendment-institute-challenges-sjp-jvp-suspension/\">opposing</a> the November 2023 suspension of Students for Justice in Palestine and Jewish Voice for Peace, the New York Police Department <a href=\"https://www.columbiaspectator.com/news/2024/04/28/knight-institute-condemns-universities-deployment-of-police-forces-nationwide/\">arrests</a> at the April 2024 “Gaza Solidarity Encampment,” and the March 2025 Immigration and Customs Enforcement <a href=\"https://www.columbiaspectator.com/news/2025/03/10/knight-institute-nyclu-condemn-arrest-of-mahmoud-khalil-sipa-24-call-on-universities-to-protect-students-and-faculty/\">detention</a> of Mahmoud Khalil, SIPA ’24."
+          },
+          {
+            "type": "text",
+            "value": "One of the most high-profile lawsuits from the institute against the second Trump administration came in March 2025. Along with the American Association of University Professors and the Middle East Studies Association, the institute <a href=\"https://www.columbiaspectator.com/news/2025/03/28/knight-institute-aaup-middle-east-studies-association-sue-trump-administration-for-ideological-deportation-policy/\">sued</a> the federal government for its “ideological-deportation policy” targeting students and faculty who participated in pro-Palestinian protests."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/6WK6Y3POKZHCDBCPX26N3K32ZA.jpg",
+              "caption": "Pro-Palestinian protests were a flashpoint in the Trump administration’s scrutiny of Columbia.",
+              "credit": "Sydney Lee"
+            }
+          },
+          {
+            "type": "text",
+            "value": "A judge <a href=\"https://www.columbiaspectator.com/news/2025/09/30/judge-rules-trump-administrations-targeting-of-pro-palestinian-students-for-deportation-efforts-violated-first-amendment/\">ruled</a> in September 2025 that the policy violated the First Amendment. Four months later, a court <a href=\"https://www.columbiaspectator.com/news/2026/01/22/federal-judge-blocks-trump-administration-from-deporting-noncitizens-for-pro-palestinian-activity/\">blocked</a> the Trump administration from deporting noncitizen students and faculty for participating in pro-Palestinian protests, in response to a November 2025 motion <a href=\"https://www.columbiaspectator.com/news/2025/11/16/knight-institute-and-aaup-file-motion-to-block-trump-administration-from-deporting-pro-palestinian-protesters/\">filed</a> by the institute and the two accompanying parties in the March 2025 lawsuit."
+          },
+          {
+            "type": "text",
+            "value": "<i>[Read more: </i><a href=\"https://www.columbiaspectator.com/news/2025/07/14/knight-institute-and-aaup-argue-against-trump-administrations-ideological-deportations-in-trial/\"><i>Knight Institute and AAUP argue against Trump administration’s ‘ideological deportations’ in trial</i></a><i>]</i>"
+          },
+          {
+            "type": "text",
+            "value": "Jaffer told Spectator he is “not going to pretend that it’s been easy” being part of the institute at a time of upheaval for the University."
+          },
+          {
+            "type": "text",
+            "value": "“We’re deeply integrated into Columbia, but precisely for that reason, we have sometimes felt an obligation to speak out,” Jaffer said. “We’re part of this community too, and we want to contribute to the community in the best way that we know how.”"
+          },
+          {
+            "type": "text",
+            "value": "Jaffer pointed out any unvarnished criticism is key to the institute’s legitimacy, stating, “We can’t be credible free speech advocates elsewhere if we’re not free speech advocates here at Columbia, too.”"
+          },
+          {
+            "type": "text",
+            "value": "Since the start of campus protests over the war in Gaza in October 2023, Columbia affiliates have expressed <a href=\"https://www.columbiaspectator.com/news/2025/10/30/student-journalists-organizers-express-concern-for-free-expression-at-columbia-and-barnard-amid-immigration-crackdown-and-university-discipline/\">concern</a> over freedom of speech on campus. Barnard and Columbia <a href=\"https://www.columbiaspectator.com/news/2025/09/10/barnard-and-columbia-claim-bottom-two-spots-in-annual-fire-college-free-speech-rankings/\">claimed</a> the bottom two spots in the 2026 Foundation for Individual Rights and Expression’s annual college free speech rankings."
+          },
+          {
+            "type": "text",
+            "value": "<b>The institute’s future</b>"
+          },
+          {
+            "type": "text",
+            "value": "Throughout its 10 years, the institute has also championed several education-based initiatives on <a href=\"https://www.columbiaspectator.com/news/2023/02/12/knight-first-amendment-institute-hosts-panel-on-surveillance-and-media-featuring-pulitzer-winner-ronan-farrow-among-others/\">surveillance</a>, <a href=\"https://www.columbiaspectator.com/news/2024/02/22/knight-first-amendment-institute-seas-co-host-symposium-on-ai-and-public-discourse/\">artificial intelligence</a>, <a href=\"https://www.columbiaspectator.com/news/2024/04/08/knight-first-amendment-institute-hosts-event-on-extent-and-limitations-of-speech-rights-of-public-employees/\">free speech</a> and <a href=\"https://www.columbiaspectator.com/news/2026/02/19/blueprint-for-reconstruction-knight-institute-launches-initiative-to-safeguard-the-future-of-free-expression/\">expression</a>, and <a href=\"https://www.columbiaspectator.com/news/2024/10/21/knight-first-amendment-institute-hosts-symposium-exhibition-on-exchange-of-ideas-across-borders/\">censorship</a>. It also supports students through an externship program and a summer internship program."
+          },
+          {
+            "type": "text",
+            "value": "Despite the national scrutiny on Columbia, Jaffer still believes that the University is the best collaborator to ensure the institute’s longevity, pointing to Columbia’s sprawling network of schools and institutes."
+          },
+          {
+            "type": "text",
+            "value": "“The Knight Institute is a really amazing, unique organization that Columbia should see as a kind of jewel,” Jaffer said."
+          },
+          {
+            "type": "text",
+            "value": "Cobb added that in recent years, the institute has “refined its mission” and become aware of where it can intervene in pressing legal and political issues."
+          },
+          {
+            "type": "text",
+            "value": "“It’s not easy bringing these challenges,” Cobb said. “It especially has not been easy bringing these challenges at a point where the University has been scrutinized and we’ve been under the gun politically. But the Knight First Amendment Institute has steadfastly clung to the principles to which it was founded.”"
+          },
+          {
+            "type": "text",
+            "value": "Similarly, Lemann praised the institute’s activities, “the quality of its staff, and the impact it’s had, both in shaping the intellectual climate and in the courtroom.”"
+          },
+          {
+            "type": "text",
+            "value": "As the institute gears up for the next decade, Jaffer sees the organization he leads as a vehicle for progress."
+          },
+          {
+            "type": "text",
+            "value": "“We are, as a country, in this really perilous moment,” Jaffer said. “I hope that the institute can play an important part in bringing the country back from that brink and building a stronger system of free expression that is more resistant to authoritarian impulses and attacks.”"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy News Editor Joseph Zuloaga can be contacted at</i><a href=\"mailto:joseph.zuloaga@columbiaspectator.com\"><i> joseph.zuloaga@columbiaspectator.com</i></a><i>. Follow him on X </i><a href=\"https://twitter.com/JosephZuloaga\"><i>@josephzuloaga</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>.</i></b>"
+          }
+        ],
+        "headline": "A decade since its founding, Knight First Amendment Institute leaders reflect on organization’s evolution",
+        "dek": "Since May 2016, the institute has undergone several stress tests via litigation against President Donald Trump and navigating its relationship with Columbia.",
+        "date": "May 1, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/joseph-zuloaga/\">Joseph Zuloaga</a>",
+        "byline2": "",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/IBNZRP6IIJCKXAYXMUBKOWO3WU.JPG",
+        "cover_caption": "London Connolly / Staff Photographer",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1r0CeqgrRrTwiCZHZSABeohfSiMEcR7WZqmbKSFyh-nw/edit?usp=sharing"
       }
     }
   }
